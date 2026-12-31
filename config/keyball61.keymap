@@ -1,7 +1,7 @@
 #define DEFAULT 0
 //#define NUM     1
-#define SYM     1
-#define FUN     2
+#define LOWER     1
+#define RAISE     2
 #define MOUSE   3
 #define SCROLL  4
 #define SNIPE   5
@@ -59,12 +59,20 @@
 
         default_layer {
             label = "COLEMAK";
+
+// ------------------------------------------------------------------------------------------------------------
+// |  ESC  |  1  |  2  |  3   |  4   |  5   |                   |  6        |  7    |  8    |  9   |   0   |   `   |
+// |  TAB  |  Q  |  W  |  F   |  P   |  B   |                   |  J        |  L    |  U    |  Y   |   ;   |   -   |
+// |  CTRL |GUI/A|ALT/R|CTRL/S|SHFT/T|  G   |                   |  M        |SHFT/N |CTRL/E |ALT/I | GUI/O |   '   |
+// | SHIFT |  Z  |  X  |  C   |  D   |  V   |   "["  |  |  "]"  |  K        |  H    |  ,    |  .   |   /   | SHIFT |
+// | BSPC  |SNIPE| ALT | GUI  |LOWER | SPACE| SCROLL |  | ENTER | RAISE/BSPC|                      | GUI   |DELETE |
+
             bindings = < 
 &kp ESC         &kp N1     &kp N2        &kp N3      &kp N4      &kp N5                                          &kp N6           &kp N7  &kp N8     &kp N9   &kp N0         &kp GRAVE
 &kp TAB         &kp Q      &kp W         &kp F       &kp P       &kp B                                           &kp J            &kp L   &kp U      &kp Y    &kp SEMI       &kp MINUS
 &kp LCTRL       &kp A      &kp R         &kp S       &kp T       &kp G                                           &kp M            &kp N   &kp E      &kp I    &kp O          &kp SQT
 &kp LSHFT       &kp Z      &kp X         &kp C       &kp D       &kp V            &kp LBKT          &kp RBKT     &kp K            &kp H   &kp COMMA  &kp DOT  &kp FSLH       &kp RSHFT
-&none           &none      &kp LALT  &kp LGUI    &mo SNIPE   &lt MOUSE SPACE  &mo SCROLL            &kp ENTER    &lt SYM BACKSPACE                            &kp RIGHT_ALT  &kp DELETE
+&kp BSPC        &mo SNIPE  &kp LALT      &kp LGUI    &mo LOWER   &lt MOUSE SPACE  &mo SCROLL        &kp RET      &lt RAISE BSPC                               &kp RGUI       &kp DELETE
             >;
         };
 
@@ -80,8 +88,8 @@
 //            label = "NUM";
 //        };
 
-        symbol_layer {
-            label = "SYM";
+        lower_layer {
+            label = "LOWER";
             bindings = <
 &trans  &kp EXCLAMATION  &kp AT_SIGN   &kp HASH      &kp DOLLAR    &kp PERCENT                  &kp CARET       &kp AMPERSAND  &kp ASTERISK      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans
 &trans  &trans           &trans        &trans        &trans        &trans                       &trans          &trans         &trans            &trans                &trans                 &trans
@@ -91,8 +99,8 @@
             >;
         };
 
-        function_layer {
-            label = "FUN";
+        raise_layer {
+            label = "RAISE";
             bindings = <
 &trans  &trans  &trans   &trans   &trans   &trans                  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &kp F1  &kp F2   &kp F3   &kp F4   &trans                  &trans  &trans  &trans  &trans  &trans  &trans
