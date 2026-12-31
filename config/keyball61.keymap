@@ -119,14 +119,14 @@
 // |  TAB  |  Q  |  W  |  F   |  P   |  B   |                   |  J        |  L    |  U    |  Y   |   ;   |   -   |
 // |  CTRL |GUI/A|ALT/R|CTRL/S|SHFT/T|  G   |                   |  M        |SHFT/N |CTRL/E |ALT/I | GUI/O |   '   |
 // | SHIFT |  Z  |  X  |  C   |  D   |  V   |   "["  |  |  "]"  |  K        |  H    |  ,    |  .   |   /   | SHIFT |
-// | BSPC  |SNIPE| ALT | GUI  |LOWER | SPACE| SCROLL |  | ENTER | RAISE/BSPC|                      | GUI   |DELETE |
+// | BSPC  |SNIPE| ALT | GUI  |LOWER |SCROLL| SPACE  |  | ENTER | RAISE/BSPC|                      | GUI   |DELETE |
 
             bindings = < 
 &kp ESC         &kp N1     &kp N2        &kp N3      &kp N4      &kp N5                                          &kp N6           &kp N7  &kp N8     &kp N9   &kp N0         &kp GRAVE
 &kp TAB         &kp Q      &kp W         &kp F       &kp P       &kp B                                           &kp J            &kp L   &kp U      &kp Y    &kp SEMI       &kp MINUS
 &kp LCTRL       &kp A      &kp R         &kp S       &kp T       &kp G                                           &kp M            &kp N   &kp E      &kp I    &kp O          &kp SQT
-&kp LSHFT       &kp Z      &kp X         &kp C       &kp D       &kp V            &kp LBKT          &kp RBKT     &kp K            &kp H   &kp COMMA  &kp DOT  &kp FSLH       &kp RSHFT
-&kp BSPC        &mo SNIPE  &kp LALT      &kp LGUI    &mo LOWER   &lt MOUSE SPACE  &mo SCROLL        &kp RET      &lt RAISE BSPC                               &kp RGUI       &kp DELETE
+&kp LSHFT       &kp Z      &kp X         &kp C       &kp D       &kp V         &kp LBKT          &kp RBKT     &kp K            &kp H   &kp COMMA  &kp DOT  &kp FSLH       &kp RSHFT
+&kp BSPC        &mo SNIPE  &kp LALT      &kp LGUI    &mo LOWER   &mo SCROLL    &lt MOUSE SPACE   &kp RET      &lt RAISE BSPC                               &kp RGUI       &kp DELETE
             >;
         };
 
