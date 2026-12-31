@@ -41,6 +41,60 @@
 	};
 };
 
+/ {
+    combos {
+        compatible = "zmk,combos";
+        
+		combo_LGUI {
+            timeout-ms = <50>;
+            key-positions = <25 37>;
+            bindings = <&sk LGUI>;
+        };
+
+		combo_ALT {
+            timeout-ms = <50>;
+            key-positions = <26 38>;
+            bindings = <&sk LALT>;
+        };
+
+		combo_LCTRL {
+            timeout-ms = <50>;
+            key-positions = <27 39>;
+            bindings = <&sk LCTRL>;
+        };
+
+		combo_LSHFT {
+            timeout-ms = <50>;
+            key-positions = <28 40>;
+            bindings = <&sk LSHFT>;
+        };
+
+		combo_RSHFT {
+            timeout-ms = <50>;
+            key-positions = <31 45>;
+            bindings = <&sk RSHFT>;
+        };
+
+		combo_RCTRL {
+            timeout-ms = <50>;
+            key-positions = <32 46>;
+            bindings = <&sk RCTRL>;
+        };
+
+		combo_RALT {
+            timeout-ms = <50>;
+            key-positions = <33 47>;
+            bindings = <&sk RALT>;
+        };
+
+		combo_RGUI {
+            timeout-ms = <50>;
+            key-positions = <34 48>;
+            bindings = <&sk RGUI>;
+        };
+    };
+};
+
 &lt {
     tapping-term-ms = <240>;
     flavor = "balanced";
